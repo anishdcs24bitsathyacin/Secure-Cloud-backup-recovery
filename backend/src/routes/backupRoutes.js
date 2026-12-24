@@ -1,0 +1,10 @@
+const router=require('express').Router();
+const c=require('../controllers/backupController');
+router.get('/',c.list);
+router.get('/activity',c.activity);
+router.post('/',c.create);
+router.post('/:id/run',c.runNow);
+router.patch('/:id/toggle',c.toggle);
+router.patch('/:id',c.update);
+router.delete('/:id',c.remove);
+module.exports=router;

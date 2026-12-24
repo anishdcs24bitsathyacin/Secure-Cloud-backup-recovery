@@ -1,0 +1,5 @@
+-- VaultSync schema is managed by backend/src/database/init.js.
+-- Run from the backend directory: npm run db:init
+-- The initializer creates users, backup_jobs, restore_requests and backup_activity.
+-- It also applies safe additive migrations to older backup_jobs tables.
+-- Do not run DROP TABLE statements; initialization is intentionally non-destructive.

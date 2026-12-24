@@ -1,0 +1,2 @@
+-- Default administrator is inserted safely by npm run db:init:
+-- admin@backup.local / ChangeMe123! (change immediately after first login).
